@@ -4,6 +4,7 @@ vim.pack.add({
 
 vim.g.bullets_enabled_file_types = { 'markdown', 'text', 'gitcommit', 'scratch', 'lua' }
 vim.g.bullets_set_mappings = 0
+vim.g.bullets_nested_checkboxes = 0
 
 local map = vim.keymap.set
 
