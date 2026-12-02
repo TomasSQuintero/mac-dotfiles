@@ -58,6 +58,9 @@ sioyek = [
 qimgv = [
 	{ run = 'qimgv %s1', orphan = true, desc = "qimgv", for = "linux" },
 ]
+mpv = [
+	{ run = 'mpv %s', orphan = true, desc = "mpv", for = "unix" },
+]
 
 [open]
 rules = [
@@ -67,6 +70,8 @@ rules = [
 	{ mime = "text/*", use = [ "edit", "reveal" ] },
 	# Image
 	{ mime = "image/*", use = [ "qimgv", "open", "reveal" ] },
+	# WebM con mpv
+	{ mime = "video/webm", use = [ "mpv", "play", "reveal" ] },
 	# Media
 	{ mime = "{audio,video}/*", use = [ "play", "reveal" ] },
 	# Code
