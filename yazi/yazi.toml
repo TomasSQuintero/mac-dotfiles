@@ -83,7 +83,7 @@ rules = [
 	# Virtual file system
 	{ mime = "vfs/{absent,stale}", use = "download" },
 	# PDF
-	{ mime = "application/pdf", use = [ "sioyek", "reveal" ] },
+	# { mime = "application/pdf", use = [ "sioyek", "reveal" ] },
 	# Fallback
 	{ url = "*", use = [ "open", "reveal" ] },
 ]
